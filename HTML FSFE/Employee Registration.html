@@ -1,0 +1,45 @@
+<html>
+    <head>
+        <title>
+            Employee registration
+            </title>
+        </head>
+        <body align="center" bgcolor="lightyellow">
+        <h1>EMPLOYEE REGISTRATION FORM</h1>
+        <form action="LOgin.html" method="get/post">
+        Employee NAME: <input type="text" name="g1" placeholder="Enter your Name" autofocus><br><br>
+        Password: <input type="password" name="g2" minlenght="6" required><br><br>
+        Email: <input type="email" name="g3" placeholder="abc@ln.edu.in" required><br><br>
+        Age: <input type="number" name="g4" minlenght="2" required><br><br>
+        Date of birth: <input type="date" name="g5" required><br><br>
+        Preferred Interview Time: <input type="time" name="g6" required><br><br>
+        
+        Gender: <input type="radio" name="g6" required>Male
+        <input type="radio" name="g7" required>Female<br><br>
+
+                        Skills known : <input type="checkbox" name="g8">HTML
+                            <input type="checkbox" name="g8">CSS
+                            <input type="checkbox" name="g8">java script<br><br>
+
+                            Select Department: <select name="g9" required>
+                                <option value="1">SELECT</option>
+                                <option>CSE</option>
+                                <option>ECE</option>
+                                <option>EEE</option>
+                                </select><br><br>
+
+                                Upload Resume: <input type="file" name="g10" placeholder="Uploadfile" accept=".pdf,.doc,.docx" required><br><br>
+                                
+                            Address : <textarea name = "g11" required rows = "4" col = "30"
+                            placeholder = "Enter your address">
+                        </textarea><br><br>
+
+                        Work Experience: <input type = "range" id = "exp" min = "0" max = "100"><br><br>
+
+                        LinkedIn Profile: <input type = "text" name = "g12" placeholder = "Enter LinkedIn URL" required><br><br>
+                        <button type = "submit"> Register</button>
+                        <button type = "reset"> Clear all</button>
+
+                   </form>
+            </body>
+    </html>
