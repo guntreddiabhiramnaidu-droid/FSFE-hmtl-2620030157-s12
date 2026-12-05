@@ -1,0 +1,24 @@
+<html>
+  <body>
+    <h2>
+      Random Dog Image
+    </h2>
+    <button onclick="getDog()">Get Dog</button><br><br>
+    <img id="dogImage" width="300">
+    <script>
+      async function getDog() {
+        try {
+          let response = await fetch("https://thedogapi.com");
+          let data = await response.json();
+          let imageUrl = data[0].url;
+
+          document.getElementById("dogImage").src = imageUrl;
+        } catch (error) {
+  console.error(error);
+  alert("Error details: " + error.message);
+}
+
+      }
+    </script>
+  </body>
+</html>
